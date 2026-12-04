@@ -49,19 +49,15 @@ Explore each level while avoiding or engaging enemies. Use directional movement,
 
 ## Gameplay Preview
 
-![Gameplay](media/gameplay.gif)
+![Gameplay](media/NeoHunter.gif)
 
 ---
 
 ## Screenshots
 
-| Gameplay | Combat |
-|----------|--------|
-| ![](media/screenshot1.png) | ![](media/screenshot2.png) |
-
-| Dash | Environment |
-|------|-------------|
-| ![](media/screenshot3.png) | ![](media/screenshot4.png) |
+<img width="1650" height="842" alt="Screenshot 2026-12-04 004937" src="https://github.com/user-attachments/assets/4ec76cdd-cf2a-4610-a04e-e65c17722d31" />
+<img width="1233" height="817" alt="Screenshot 2026-12-04 005049" src="https://github.com/user-attachments/assets/a0a0a860-75ac-4bcc-9a51-c3fbdd596dff" />
+<img width="1202" height="832" alt="Screenshot 2026-12-04 005134" src="https://github.com/user-attachments/assets/2a14bccd-7f1b-476f-9c1c-d7cb0398c32d" />
 
 ---
 
